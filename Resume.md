@@ -39,7 +39,7 @@ David Ebbo
 ### Software Engineer, Microsoft ASP.NET and .NET Framework,  1998-2009
 
 - Key developer on the original team that made the highly successful ASP.NET Framework
-- Owned the design and implementation of several core component, including the Compilation System and the Control Framework
+- Owned the design and implementation of several core components, including the Compilation System and the Control Framework
 
 
 ### Software Engineer, Microsoft Office,  1993-1997
